@@ -1,0 +1,257 @@
+{
+  "project": "SmartISET Kébili",
+  "version": "1.0",
+  "language": "fr",
+  "description": "Jeu de données d'entraînement pour la classification d'intentions du chatbot SmartISET Kébili.",
+  "notice": "Les réponses sont des modèles génériques à valider et compléter avec les informations officielles de l'ISET de Kébili. Ne pas publier de dates, montants, coordonnées ou pièces justificatives non vérifiés.",
+  "intents": [
+    {
+      "tag": "salutation",
+      "patterns": [
+        "Bonjour",
+        "Bonsoir",
+        "Salut",
+        "Coucou",
+        "Bonjour chatbot",
+        "Est-ce que tu es là ?",
+        "Tu peux m'aider ?",
+        "J'ai une question",
+        "Je voudrais un renseignement",
+        "Comment ça va ?",
+        "Hello",
+        "S'il vous plaît, j'ai besoin d'aide",
+        "Je peux poser une question ?",
+        "Y a quelqu'un ?",
+        "Aidez-moi s'il vous plaît"
+      ],
+      "responses": [
+        "Bonjour ! Bienvenue sur SmartISET Kébili. Je peux vous renseigner sur l'inscription, les examens, les absences, les stages, les bourses et les services étudiants. Que souhaitez-vous savoir ?",
+        "Bonsoir ! Je suis l'assistant virtuel de SmartISET Kébili. Posez votre question en quelques mots et je ferai de mon mieux pour vous orienter."
+      ]
+    },
+    {
+      "tag": "inscription",
+      "patterns": [
+        "Comment faire mon inscription à l'ISET de Kébili ?",
+        "Quelles sont les étapes de l'inscription ?",
+        "Quels documents faut-il pour s'inscrire ?",
+        "Je veux m'inscrire en première année",
+        "Comment confirmer mon inscription ?",
+        "Où déposer mon dossier d'inscription ?",
+        "Quand commence l'inscription universitaire ?",
+        "Quelle est la date limite d'inscription ?",
+        "Est-ce que l'inscription se fait en ligne ?",
+        "Comment obtenir une attestation d'inscription ?",
+        "J'ai perdu mon reçu d'inscription, que faire ?",
+        "Comment renouveler mon inscription ?",
+        "Je suis nouvel étudiant, quelles démarches dois-je faire ?",
+        "Quels papiers préparer pour l'inscription administrative ?",
+        "À qui demander des informations sur mon inscription ?"
+      ],
+      "responses": [
+        "Pour votre inscription à l'ISET de Kébili, consultez les instructions et le calendrier publiés par l'administration pour l'année universitaire en cours. La liste exacte des pièces, les modalités de dépôt et les délais doivent être confirmés auprès du service de scolarité. Si vous me précisez s'il s'agit d'une première inscription ou d'un renouvellement, je pourrai mieux vous orienter.",
+        "Pour obtenir une attestation d'inscription ou résoudre un problème de dossier, adressez-vous au service de scolarité avec votre identité et votre numéro d'étudiant si vous en possédez un. Les documents et horaires de retrait sont à confirmer auprès de l'administration."
+      ]
+    },
+    {
+      "tag": "examens",
+      "patterns": [
+        "Quand commencent les examens ?",
+        "Où trouver le calendrier des examens ?",
+        "Je cherche la date de mon examen",
+        "À quelle heure commence l'examen ?",
+        "Dans quelle salle se déroule l'examen ?",
+        "Comment consulter le planning des épreuves ?",
+        "Est-ce que le calendrier des examens est publié ?",
+        "Les examens sont-ils reportés ?",
+        "Où afficher les convocations aux examens ?",
+        "Comment savoir dans quelle salle je passe ?",
+        "Quel est le programme des examens du semestre ?",
+        "Quand auront lieu les examens de rattrapage ?",
+        "Y a-t-il un changement dans les horaires des examens ?",
+        "Je n'arrive pas à trouver mon emploi du temps d'examen",
+        "Qui contacter pour une erreur sur ma convocation ?"
+      ],
+      "responses": [
+        "Le calendrier des examens, les horaires et les salles sont communiqués par les canaux officiels de l'ISET de Kébili et/ou les départements concernés. Consultez la dernière version publiée, car des changements peuvent survenir. Pour une erreur sur votre convocation, contactez votre département ou le service de scolarité.",
+        "Je ne dispose pas ici d'un calendrier officiel actualisé. Vérifiez l'affichage ou la communication officielle de votre département avant de vous déplacer."
+      ]
+    },
+    {
+      "tag": "emploi_du_temps",
+      "patterns": [
+        "Où trouver mon emploi du temps ?",
+        "Je veux consulter mon planning des cours",
+        "À quelle heure commence le cours demain ?",
+        "Quel est mon horaire cette semaine ?",
+        "Où est affiché l'emploi du temps ?",
+        "Mon emploi du temps a-t-il changé ?",
+        "Comment connaître la salle de cours ?",
+        "Dans quelle salle avons-nous le cours ?",
+        "Je cherche l'emploi du temps de ma classe",
+        "Quand aura lieu le prochain cours ?",
+        "Y a-t-il cours aujourd'hui ?",
+        "Le cours de demain est-il maintenu ?",
+        "Comment obtenir le planning de mon groupe ?",
+        "Je ne trouve pas l'emploi du temps de mon département",
+        "Qui contacter en cas d'erreur dans l'horaire ?"
+      ],
+      "responses": [
+        "Consultez l'emploi du temps communiqué par votre département ou votre responsable de classe. Vérifiez toujours la date de mise à jour, le groupe, la salle et les éventuelles modifications. SmartISET ne doit afficher un horaire précis que si celui-ci provient d'une source officielle actualisée.",
+        "Pour signaler une erreur ou un conflit d'horaire, contactez le département concerné ou le responsable pédagogique de votre formation."
+      ]
+    },
+    {
+      "tag": "absences",
+      "patterns": [
+        "Quelle est la règle concernant les absences ?",
+        "Combien d'absences sont autorisées ?",
+        "Que se passe-t-il si je suis absent ?",
+        "Comment justifier une absence ?",
+        "Où déposer un justificatif médical ?",
+        "Quel est le délai pour justifier une absence ?",
+        "Une absence peut-elle être justifiée ?",
+        "J'ai été malade et j'ai raté un cours",
+        "Comment régulariser mes absences ?",
+        "Est-ce que les absences sont comptabilisées en TD ?",
+        "Est-ce que je risque l'exclusion à cause des absences ?",
+        "À qui envoyer mon certificat médical ?",
+        "Je veux connaître le règlement des absences",
+        "Comment vérifier mon nombre d'absences ?",
+        "J'ai une absence non justifiée, que dois-je faire ?"
+      ],
+      "responses": [
+        "Les règles relatives aux absences, aux justificatifs, aux délais de dépôt et aux conséquences pédagogiques dépendent du règlement officiel applicable. Consultez le règlement des études et contactez votre département ou le service de scolarité pour vérifier votre situation. Ne tardez pas à transmettre un justificatif selon la procédure officielle.",
+        "Pour justifier une absence, demandez au service compétent quel justificatif est accepté, à qui le remettre et dans quel délai. Le chatbot ne peut pas confirmer qu'une absence est acceptée sans validation de l'administration."
+      ]
+    },
+    {
+      "tag": "notes_releves",
+      "patterns": [
+        "Où consulter mes notes ?",
+        "Quand les résultats seront-ils publiés ?",
+        "Comment obtenir mon relevé de notes ?",
+        "Je veux télécharger mon bulletin",
+        "Où récupérer mon relevé de notes ?",
+        "Une note est incorrecte, que faire ?",
+        "Comment demander la vérification d'une note ?",
+        "Je n'arrive pas à voir mes résultats",
+        "Mes notes du semestre sont-elles disponibles ?",
+        "Comment calculer ma moyenne ?",
+        "Quand aura lieu la délibération ?",
+        "Comment obtenir une attestation de réussite ?",
+        "J'ai besoin d'un relevé officiel",
+        "À qui signaler une erreur dans mes résultats ?",
+        "Est-ce que je peux récupérer mes anciennes notes ?"
+      ],
+      "responses": [
+        "Les notes et résultats sont publiés selon les procédures officielles de l'établissement. Consultez la plateforme ou les affichages indiqués par votre département. Pour obtenir un relevé officiel, une attestation de réussite ou signaler une erreur, contactez le service de scolarité en précisant votre identité et votre formation.",
+        "Si une note vous semble incorrecte, adressez-vous rapidement à l'enseignant concerné ou au service compétent en suivant la procédure de réclamation officielle. Le chatbot ne peut ni modifier ni valider une note."
+      ]
+    },
+    {
+      "tag": "stages",
+      "patterns": [
+        "Comment trouver un stage ?",
+        "Quels documents faut-il pour le stage ?",
+        "Je cherche la fiche de stage",
+        "Comment obtenir une convention de stage ?",
+        "Où déposer ma convention de stage ?",
+        "Quelle est la procédure pour un stage d'initiation ?",
+        "Quelles sont les étapes du stage de perfectionnement ?",
+        "Quand dois-je commencer mon stage ?",
+        "Quelle est la durée du stage ?",
+        "Comment faire valider mon sujet de stage ?",
+        "Qui doit signer ma convention ?",
+        "Comment rédiger mon rapport de stage ?",
+        "Quand déposer le rapport de stage ?",
+        "Est-ce qu'il faut une attestation de présence en stage ?",
+        "À qui demander des informations sur les stages ?"
+      ],
+      "responses": [
+        "Pour effectuer un stage, commencez par consulter les consignes de votre département ou du service chargé des stages. La procédure peut comprendre une recherche d'organisme d'accueil, une validation pédagogique, une convention et des documents de suivi. Les formulaires, signatures, délais et durées doivent être confirmés dans les documents officiels de votre formation.",
+        "Pour un stage d'initiation ou de perfectionnement, demandez à votre département le guide de stage correspondant à votre niveau. Vérifiez les modalités de validation du sujet, de la convention, du suivi et du dépôt du rapport avant de commencer.",
+        "Pour toute question sur le rapport de stage, utilisez le modèle et les consignes fournis par votre département. Confirmez le format, la date limite et les modalités de remise auprès de votre encadrant."
+      ]
+    },
+    {
+      "tag": "bourses_oous",
+      "patterns": [
+        "Comment demander une bourse universitaire ?",
+        "Quelles sont les conditions pour obtenir une bourse ?",
+        "Où déposer mon dossier de bourse ?",
+        "Quels documents faut-il pour la bourse ?",
+        "Comment suivre ma demande de bourse ?",
+        "Quand les bourses seront-elles versées ?",
+        "Ma bourse n'a pas été versée, que faire ?",
+        "Comment contacter l'Office des œuvres universitaires du Sud ?",
+        "Je veux des informations sur l'OOUS",
+        "Comment renouveler ma bourse ?",
+        "Quelle est la date limite du dossier de bourse ?",
+        "Est-ce que je peux bénéficier d'une bourse ?",
+        "Comment connaître l'état de mon dossier social ?",
+        "À qui demander une attestation pour la bourse ?",
+        "Où trouver les annonces concernant les bourses universitaires ?"
+      ],
+      "responses": [
+        "Les demandes de bourse et leur suivi relèvent des services compétents des œuvres universitaires. Consultez les annonces officielles de l'Office des œuvres universitaires du Sud (OOUS) pour connaître les critères, pièces justificatives, délais et modalités de dépôt applicables à l'année en cours. SmartISET ne peut pas confirmer l'éligibilité ni l'état individuel d'un dossier.",
+        "Si votre bourse n'a pas été versée ou si votre dossier est en attente, contactez directement le service des bourses compétent avec les références de votre demande. Ne transmettez pas de données personnelles sensibles dans le chatbot."
+      ]
+    },
+    {
+      "tag": "foyer_resto",
+      "patterns": [
+        "Comment demander une place au foyer universitaire ?",
+        "Où se trouve le foyer universitaire ?",
+        "Comment faire une demande d'hébergement ?",
+        "Quels documents faut-il pour le logement universitaire ?",
+        "Quand les demandes de foyer ouvrent-elles ?",
+        "Comment renouveler ma chambre au foyer ?",
+        "Comment bénéficier du restaurant universitaire ?",
+        "Quels sont les horaires du restaurant universitaire ?",
+        "Où se trouve le restaurant universitaire ?",
+        "Quel est le prix du repas universitaire ?",
+        "Le restaurant universitaire est-il ouvert aujourd'hui ?",
+        "Comment obtenir une carte de restauration ?",
+        "À qui signaler un problème au foyer ?",
+        "Je cherche les informations sur l'hébergement universitaire",
+        "Comment connaître les services du restaurant universitaire ?"
+      ],
+      "responses": [
+        "Les demandes d'hébergement, les critères d'attribution, les pièces à fournir et les périodes de dépôt sont gérés par les services des œuvres universitaires compétents. Consultez leurs annonces officielles pour obtenir les informations actualisées et les coordonnées du service concerné.",
+        "Pour les horaires, tarifs, menus et conditions d'accès au restaurant universitaire, vérifiez les informations affichées ou publiées par le service gestionnaire. Ces informations peuvent changer pendant l'année universitaire."
+      ]
+    },
+    {
+      "tag": "contact_admin",
+      "patterns": [
+        "Comment contacter l'administration ?",
+        "Quel est le numéro de téléphone de l'ISET de Kébili ?",
+        "Quelle est l'adresse e-mail de l'institut ?",
+        "Où se trouve le service de scolarité ?",
+        "Je veux parler à un responsable",
+        "Comment contacter mon département ?",
+        "À qui poser une question administrative ?",
+        "Quels sont les horaires de l'administration ?",
+        "Où se trouve le bureau du directeur ?",
+        "Je souhaite prendre un rendez-vous avec l'administration",
+        "Comment signaler un problème technique ?",
+        "Je veux envoyer une réclamation",
+        "Qui peut m'aider pour mon dossier étudiant ?",
+        "Où trouver les coordonnées officielles de l'institut ?",
+        "Je n'ai pas trouvé la réponse à ma question, qui contacter ?"
+      ],
+      "responses": [
+        "Pour contacter l'administration de l'ISET de Kébili, utilisez les coordonnées publiées sur les supports officiels de l'établissement. Orientez votre demande vers le service concerné : scolarité, département, stages ou service administratif. Les numéros, adresses e-mail et horaires doivent être vérifiés avant leur publication dans SmartISET.",
+        "Si votre demande nécessite une décision ou la consultation de votre dossier personnel, contactez directement le service administratif compétent. Le chatbot fournit une orientation générale et ne remplace pas l'administration."
+      ]
+    }
+  ],
+  "fallback": {
+    "tag": "fallback",
+    "responses": [
+      "Je suis désolé, je n'ai pas bien compris votre question. Pouvez-vous la reformuler avec quelques mots-clés, par exemple « inscription », « examens », « absences » ou « stage » ?",
+      "Je ne dispose pas d'une réponse fiable à cette question. Veuillez contacter le service concerné de l'ISET de Kébili ou consulter ses communications officielles."
+    ]
+  }
+}

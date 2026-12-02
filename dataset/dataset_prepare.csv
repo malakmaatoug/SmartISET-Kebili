@@ -1,0 +1,151 @@
+﻿question,intention,question_nettoyee
+Bonjour,salutation,bonjour
+Bonsoir,salutation,bonsoir
+Salut,salutation,salut
+Coucou,salutation,coucou
+Bonjour chatbot,salutation,bonjour chatbot
+Est-ce que tu es là ?,salutation,est ce que tu es là
+Tu peux m'aider ?,salutation,tu peux m aider
+J'ai une question,salutation,j ai une question
+Je voudrais un renseignement,salutation,je voudrais un renseignement
+Comment ça va ?,salutation,comment ça va
+Hello,salutation,hello
+"S'il vous plaît, j'ai besoin d'aide",salutation,s il vous plaît j ai besoin d aide
+Je peux poser une question ?,salutation,je peux poser une question
+Y a quelqu'un ?,salutation,y a quelqu un
+Aidez-moi s'il vous plaît,salutation,aidez moi s il vous plaît
+Comment faire mon inscription à l'ISET de Kébili ?,inscription,comment faire mon inscription à l iset de kébili
+Quelles sont les étapes de l'inscription ?,inscription,quelles sont les étapes de l inscription
+Quels documents faut-il pour s'inscrire ?,inscription,quels documents faut il pour s inscrire
+Je veux m'inscrire en première année,inscription,je veux m inscrire en première année
+Comment confirmer mon inscription ?,inscription,comment confirmer mon inscription
+Où déposer mon dossier d'inscription ?,inscription,où déposer mon dossier d inscription
+Quand commence l'inscription universitaire ?,inscription,quand commence l inscription universitaire
+Quelle est la date limite d'inscription ?,inscription,quelle est la date limite d inscription
+Est-ce que l'inscription se fait en ligne ?,inscription,est ce que l inscription se fait en ligne
+Comment obtenir une attestation d'inscription ?,inscription,comment obtenir une attestation d inscription
+"J'ai perdu mon reçu d'inscription, que faire ?",inscription,j ai perdu mon reçu d inscription que faire
+Comment renouveler mon inscription ?,inscription,comment renouveler mon inscription
+"Je suis nouvel étudiant, quelles démarches dois-je faire ?",inscription,je suis nouvel étudiant quelles démarches dois je faire
+Quels papiers préparer pour l'inscription administrative ?,inscription,quels papiers préparer pour l inscription administrative
+À qui demander des informations sur mon inscription ?,inscription,à qui demander des informations sur mon inscription
+Quand commencent les examens ?,examens,quand commencent les examens
+Où trouver le calendrier des examens ?,examens,où trouver le calendrier des examens
+Je cherche la date de mon examen,examens,je cherche la date de mon examen
+À quelle heure commence l'examen ?,examens,à quelle heure commence l examen
+Dans quelle salle se déroule l'examen ?,examens,dans quelle salle se déroule l examen
+Comment consulter le planning des épreuves ?,examens,comment consulter le planning des épreuves
+Est-ce que le calendrier des examens est publié ?,examens,est ce que le calendrier des examens est publié
+Les examens sont-ils reportés ?,examens,les examens sont ils reportés
+Où afficher les convocations aux examens ?,examens,où afficher les convocations aux examens
+Comment savoir dans quelle salle je passe ?,examens,comment savoir dans quelle salle je passe
+Quel est le programme des examens du semestre ?,examens,quel est le programme des examens du semestre
+Quand auront lieu les examens de rattrapage ?,examens,quand auront lieu les examens de rattrapage
+Y a-t-il un changement dans les horaires des examens ?,examens,y a t il un changement dans les horaires des examens
+Je n'arrive pas à trouver mon emploi du temps d'examen,examens,je n arrive pas à trouver mon emploi du temps d examen
+Qui contacter pour une erreur sur ma convocation ?,examens,qui contacter pour une erreur sur ma convocation
+Où trouver mon emploi du temps ?,emploi_du_temps,où trouver mon emploi du temps
+Je veux consulter mon planning des cours,emploi_du_temps,je veux consulter mon planning des cours
+À quelle heure commence le cours demain ?,emploi_du_temps,à quelle heure commence le cours demain
+Quel est mon horaire cette semaine ?,emploi_du_temps,quel est mon horaire cette semaine
+Où est affiché l'emploi du temps ?,emploi_du_temps,où est affiché l emploi du temps
+Mon emploi du temps a-t-il changé ?,emploi_du_temps,mon emploi du temps a t il changé
+Comment connaître la salle de cours ?,emploi_du_temps,comment connaître la salle de cours
+Dans quelle salle avons-nous le cours ?,emploi_du_temps,dans quelle salle avons nous le cours
+Je cherche l'emploi du temps de ma classe,emploi_du_temps,je cherche l emploi du temps de ma classe
+Quand aura lieu le prochain cours ?,emploi_du_temps,quand aura lieu le prochain cours
+Y a-t-il cours aujourd'hui ?,emploi_du_temps,y a t il cours aujourd hui
+Le cours de demain est-il maintenu ?,emploi_du_temps,le cours de demain est il maintenu
+Comment obtenir le planning de mon groupe ?,emploi_du_temps,comment obtenir le planning de mon groupe
+Je ne trouve pas l'emploi du temps de mon département,emploi_du_temps,je ne trouve pas l emploi du temps de mon département
+Qui contacter en cas d'erreur dans l'horaire ?,emploi_du_temps,qui contacter en cas d erreur dans l horaire
+Quelle est la règle concernant les absences ?,absences,quelle est la règle concernant les absences
+Combien d'absences sont autorisées ?,absences,combien d absences sont autorisées
+Que se passe-t-il si je suis absent ?,absences,que se passe t il si je suis absent
+Comment justifier une absence ?,absences,comment justifier une absence
+Où déposer un justificatif médical ?,absences,où déposer un justificatif médical
+Quel est le délai pour justifier une absence ?,absences,quel est le délai pour justifier une absence
+Une absence peut-elle être justifiée ?,absences,une absence peut elle être justifiée
+J'ai été malade et j'ai raté un cours,absences,j ai été malade et j ai raté un cours
+Comment régulariser mes absences ?,absences,comment régulariser mes absences
+Est-ce que les absences sont comptabilisées en TD ?,absences,est ce que les absences sont comptabilisées en td
+Est-ce que je risque l'exclusion à cause des absences ?,absences,est ce que je risque l exclusion à cause des absences
+À qui envoyer mon certificat médical ?,absences,à qui envoyer mon certificat médical
+Je veux connaître le règlement des absences,absences,je veux connaître le règlement des absences
+Comment vérifier mon nombre d'absences ?,absences,comment vérifier mon nombre d absences
+"J'ai une absence non justifiée, que dois-je faire ?",absences,j ai une absence non justifiée que dois je faire
+Où consulter mes notes ?,notes_releves,où consulter mes notes
+Quand les résultats seront-ils publiés ?,notes_releves,quand les résultats seront ils publiés
+Comment obtenir mon relevé de notes ?,notes_releves,comment obtenir mon relevé de notes
+Je veux télécharger mon bulletin,notes_releves,je veux télécharger mon bulletin
+Où récupérer mon relevé de notes ?,notes_releves,où récupérer mon relevé de notes
+"Une note est incorrecte, que faire ?",notes_releves,une note est incorrecte que faire
+Comment demander la vérification d'une note ?,notes_releves,comment demander la vérification d une note
+Je n'arrive pas à voir mes résultats,notes_releves,je n arrive pas à voir mes résultats
+Mes notes du semestre sont-elles disponibles ?,notes_releves,mes notes du semestre sont elles disponibles
+Comment calculer ma moyenne ?,notes_releves,comment calculer ma moyenne
+Quand aura lieu la délibération ?,notes_releves,quand aura lieu la délibération
+Comment obtenir une attestation de réussite ?,notes_releves,comment obtenir une attestation de réussite
+J'ai besoin d'un relevé officiel,notes_releves,j ai besoin d un relevé officiel
+À qui signaler une erreur dans mes résultats ?,notes_releves,à qui signaler une erreur dans mes résultats
+Est-ce que je peux récupérer mes anciennes notes ?,notes_releves,est ce que je peux récupérer mes anciennes notes
+Comment trouver un stage ?,stages,comment trouver un stage
+Quels documents faut-il pour le stage ?,stages,quels documents faut il pour le stage
+Je cherche la fiche de stage,stages,je cherche la fiche de stage
+Comment obtenir une convention de stage ?,stages,comment obtenir une convention de stage
+Où déposer ma convention de stage ?,stages,où déposer ma convention de stage
+Quelle est la procédure pour un stage d'initiation ?,stages,quelle est la procédure pour un stage d initiation
+Quelles sont les étapes du stage de perfectionnement ?,stages,quelles sont les étapes du stage de perfectionnement
+Quand dois-je commencer mon stage ?,stages,quand dois je commencer mon stage
+Quelle est la durée du stage ?,stages,quelle est la durée du stage
+Comment faire valider mon sujet de stage ?,stages,comment faire valider mon sujet de stage
+Qui doit signer ma convention ?,stages,qui doit signer ma convention
+Comment rédiger mon rapport de stage ?,stages,comment rédiger mon rapport de stage
+Quand déposer le rapport de stage ?,stages,quand déposer le rapport de stage
+Est-ce qu'il faut une attestation de présence en stage ?,stages,est ce qu il faut une attestation de présence en stage
+À qui demander des informations sur les stages ?,stages,à qui demander des informations sur les stages
+Comment demander une bourse universitaire ?,bourses_oous,comment demander une bourse universitaire
+Quelles sont les conditions pour obtenir une bourse ?,bourses_oous,quelles sont les conditions pour obtenir une bourse
+Où déposer mon dossier de bourse ?,bourses_oous,où déposer mon dossier de bourse
+Quels documents faut-il pour la bourse ?,bourses_oous,quels documents faut il pour la bourse
+Comment suivre ma demande de bourse ?,bourses_oous,comment suivre ma demande de bourse
+Quand les bourses seront-elles versées ?,bourses_oous,quand les bourses seront elles versées
+"Ma bourse n'a pas été versée, que faire ?",bourses_oous,ma bourse n a pas été versée que faire
+Comment contacter l'Office des œuvres universitaires du Sud ?,bourses_oous,comment contacter l office des œuvres universitaires du sud
+Je veux des informations sur l'OOUS,bourses_oous,je veux des informations sur l oous
+Comment renouveler ma bourse ?,bourses_oous,comment renouveler ma bourse
+Quelle est la date limite du dossier de bourse ?,bourses_oous,quelle est la date limite du dossier de bourse
+Est-ce que je peux bénéficier d'une bourse ?,bourses_oous,est ce que je peux bénéficier d une bourse
+Comment connaître l'état de mon dossier social ?,bourses_oous,comment connaître l état de mon dossier social
+À qui demander une attestation pour la bourse ?,bourses_oous,à qui demander une attestation pour la bourse
+Où trouver les annonces concernant les bourses universitaires ?,bourses_oous,où trouver les annonces concernant les bourses universitaires
+Comment demander une place au foyer universitaire ?,foyer_resto,comment demander une place au foyer universitaire
+Où se trouve le foyer universitaire ?,foyer_resto,où se trouve le foyer universitaire
+Comment faire une demande d'hébergement ?,foyer_resto,comment faire une demande d hébergement
+Quels documents faut-il pour le logement universitaire ?,foyer_resto,quels documents faut il pour le logement universitaire
+Quand les demandes de foyer ouvrent-elles ?,foyer_resto,quand les demandes de foyer ouvrent elles
+Comment renouveler ma chambre au foyer ?,foyer_resto,comment renouveler ma chambre au foyer
+Comment bénéficier du restaurant universitaire ?,foyer_resto,comment bénéficier du restaurant universitaire
+Quels sont les horaires du restaurant universitaire ?,foyer_resto,quels sont les horaires du restaurant universitaire
+Où se trouve le restaurant universitaire ?,foyer_resto,où se trouve le restaurant universitaire
+Quel est le prix du repas universitaire ?,foyer_resto,quel est le prix du repas universitaire
+Le restaurant universitaire est-il ouvert aujourd'hui ?,foyer_resto,le restaurant universitaire est il ouvert aujourd hui
+Comment obtenir une carte de restauration ?,foyer_resto,comment obtenir une carte de restauration
+À qui signaler un problème au foyer ?,foyer_resto,à qui signaler un problème au foyer
+Je cherche les informations sur l'hébergement universitaire,foyer_resto,je cherche les informations sur l hébergement universitaire
+Comment connaître les services du restaurant universitaire ?,foyer_resto,comment connaître les services du restaurant universitaire
+Comment contacter l'administration ?,contact_admin,comment contacter l administration
+Quel est le numéro de téléphone de l'ISET de Kébili ?,contact_admin,quel est le numéro de téléphone de l iset de kébili
+Quelle est l'adresse e-mail de l'institut ?,contact_admin,quelle est l adresse e mail de l institut
+Où se trouve le service de scolarité ?,contact_admin,où se trouve le service de scolarité
+Je veux parler à un responsable,contact_admin,je veux parler à un responsable
+Comment contacter mon département ?,contact_admin,comment contacter mon département
+À qui poser une question administrative ?,contact_admin,à qui poser une question administrative
+Quels sont les horaires de l'administration ?,contact_admin,quels sont les horaires de l administration
+Où se trouve le bureau du directeur ?,contact_admin,où se trouve le bureau du directeur
+Je souhaite prendre un rendez-vous avec l'administration,contact_admin,je souhaite prendre un rendez vous avec l administration
+Comment signaler un problème technique ?,contact_admin,comment signaler un problème technique
+Je veux envoyer une réclamation,contact_admin,je veux envoyer une réclamation
+Qui peut m'aider pour mon dossier étudiant ?,contact_admin,qui peut m aider pour mon dossier étudiant
+Où trouver les coordonnées officielles de l'institut ?,contact_admin,où trouver les coordonnées officielles de l institut
+"Je n'ai pas trouvé la réponse à ma question, qui contacter ?",contact_admin,je n ai pas trouvé la réponse à ma question qui contacter
